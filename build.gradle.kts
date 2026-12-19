@@ -27,11 +27,11 @@ dependencyLocking {
 
 dependencies {
     implementation("org.jsoup:jsoup:1.24.1")
-    implementation("com.fasterxml.jackson.core:jackson-databind:2.23.0")
-    implementation("com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:2.23.0")
-    implementation("com.google.api-client:google-api-client:2.9.3")
-    implementation("com.google.oauth-client:google-oauth-client-jetty:1.39.0")
-    implementation("com.google.apis:google-api-services-calendar:v3-rev20261030-2.9.2")
+    implementation("com.fasterxml.jackson.core:jackson-databind:2.23.1")
+    implementation("com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:2.23.1")
+    implementation("com.google.api-client:google-api-client:2.9.4")
+    implementation("com.google.oauth-client:google-oauth-client-jetty:1.40.0")
+    implementation("com.google.apis:google-api-services-calendar:v3-rev20261207-2.9.4")
     implementation("org.jetbrains:annotations:26.1.0")
     implementation("org.slf4j:slf4j-api:2.0.20")
     implementation("org.slf4j:slf4j-simple:2.0.20")
